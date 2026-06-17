@@ -1,0 +1,13 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class CollRemove {
+	public static void main(String[] args) {
+		var list = new ArrayList<String>(
+				List.of("バラ", "チューリップ", "あさがお", "ヒヤシンス"));
+		
+		list.removeIf(v -> v.length() > 4);
+		
+		System.out.println(list);
+	}
+}
